@@ -1,0 +1,40 @@
+{
+  "grid_size": 4,
+  "logging": {
+    "level": "info",
+    "include_timestamps": true,
+    "include_cell_ids": true
+  },
+  "motion": {
+    "drive_speed_m_s": 0.12,
+    "heading_kp": 2.2,
+    "drive_tol_m": 0.003,
+    "turn_kp": 1.5,
+    "turn_max_w": 1.5,
+    "turn_tol_deg": 0.6,
+    "turn_stable_steps": 3,
+    "forward_sign": 1,
+    "turn_sign": 1,
+    "cell_size_m": 0.25,
+    "wheel_radius_m": 0.03375,
+    "front_sensor_offset_m": 0.038,
+    "side_sensor_offset_m": 0.028,
+    "front_stop_distance_m": 0.09
+  },
+  "planner": {
+    "default_algo": "frontier"
+  },
+  "mapping": {
+    "visit_color_low": [224, 252, 224],
+    "visit_color_high": [8, 120, 8],
+    "visit_color_max": 8,
+    "wall_classify_deadzone_m": 0.01
+  },
+  "coordination": {
+    "frontier_claim_ttl_s": 5.0,
+    "frontier_claim_broadcast_interval_s": 2.0,
+    "reservation_ttl_s": 1.5
+  },
+  "front_wall_margin_m": 0.03,
+  "side_wall_margin_m": 0.03
+}
